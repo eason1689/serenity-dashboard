@@ -2,12 +2,12 @@
   "date": "2026-12-04",
   "signals": {
     "strong": {
-      "armed": false,
-      "lastDeviation": 1.355520560751069
+      "armed": true,
+      "lastDeviation": null
     },
     "weak": {
-      "armed": false,
-      "lastDeviation": -1.8491468634322028
+      "armed": true,
+      "lastDeviation": null
     }
   }
 }
