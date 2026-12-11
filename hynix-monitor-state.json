@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "signals": {
     "strong": {
-      "armed": true,
-      "lastDeviation": null
+      "armed": false,
+      "lastDeviation": 4.32843780687236
     },
     "weak": {
-      "armed": false,
-      "lastDeviation": -2.065696564054166
+      "armed": true,
+      "lastDeviation": null
     }
   }
 }
