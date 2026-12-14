@@ -6,8 +6,8 @@
       "lastDeviation": null
     },
     "weak": {
-      "armed": false,
-      "lastDeviation": -3.043280038988195
+      "armed": true,
+      "lastDeviation": null
     }
   }
 }
