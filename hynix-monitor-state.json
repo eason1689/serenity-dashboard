@@ -3,7 +3,7 @@
   "signals": {
     "strong": {
       "armed": false,
-      "lastDeviation": 1.8906905227844577
+      "lastDeviation": 2.4179480011182615
     },
     "weak": {
       "armed": true,
